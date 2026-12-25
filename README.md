@@ -3,6 +3,7 @@
 > **Logline（一句话故事）**：杜隆塔尔的同一日黎明，一名兽人苦工与一名兽人战士，在两条战线上做着同一件事——为部落流汗，为部落流血。黄昏归营，他们在篝火旁相遇，把"For the Horde"还给了真正配得上它的人。
 >
 > **片长**：60 秒
+>
 > **基调**：好莱坞实拍 CG 真实感（ILM/WETA 级 PBR 渲染）+ 严格保留魔兽视觉 DNA · 纯魔兽争霸世界观
 > **形式**：AI 生成（即梦 Seedream 2.0 + 即梦 Seedance 2.0）+ 真人配音 + Suno 配乐
 > **主题**：英雄的史诗，是无数没有名字的人用同一种疲惫堆出来的
@@ -29,8 +30,8 @@
 
 | 角色 | 备注 |
 |------|------|
-| 编剧 / 导演 / 制片 | 你 |
-| AI 操作 | 你 + Kiro |
+| 编剧 / 导演 / 制片 | ankalahao（maintainer） |
+| AI 操作 | ankalahao + Kiro |
 | 配音 | 魔兽原声（"Work, work" / "For the Horde"）+ ElevenLabs / Fish Audio |
 | 配乐 | Suno v4（双段式定制） |
 | 后期 | DaVinci Resolve（必须）+ After Effects（字幕特效） |
@@ -69,3 +70,31 @@ aiduanpian/
     ├── characters/                 # 角色一致性图（Seedream 锚定图）
     └── scenes/                     # 场景关键帧
 ```
+
+---
+
+## About this project (English)
+
+**aiduanpian** is an open production package for AI-generated short films. It documents a complete, reproducible workflow — from concept and screenplay to character/scene design, shot-by-shot prompt tables (image + video models), audio cue sheets timed to 0.5s, and a post-production plan — so other creators can adapt the same pipeline to their own AI short-film projects.
+
+### What's inside
+
+- `docs/01_角色设计.md` — character sheets, costumes, weapons, consistency prompts
+- `docs/02_场景设计.md` — locations, lighting and color-temperature specs
+- `docs/03_剧情与剧本.md` — three-act structure and full 18-shot screenplay
+- `docs/04_视听风格.md` — cinematography, grading, typography, music and sound design
+- `docs/05_Prompt总表.md` — copy-ready prompts for every shot (image + video)
+- `docs/06_音轨表.md` — BGM / dialogue / SFX cue sheet
+- `docs/07_制片包.md` — schedule, budget estimate, asset list, distribution plan
+
+### How to use
+
+Start with `方案_魔兽争霸AI短片.md` for the concept and toolchain, then work through `docs/` in order. The prompt tables are model-agnostic in structure and can be adapted to other image/video generation tools.
+
+### Maintenance & contributing
+
+This project is actively maintained by its primary maintainer, [@ankalahao](https://github.com/ankalahao), who reviews issues and pull requests, updates the prompt tables as generation models evolve, and manages releases. Issues and PRs are welcome — especially prompt improvements, workflow adaptations for other models, and translations.
+
+### License
+
+The original documentation and workflow in this repository are licensed under [CC BY 4.0](LICENSE). This is a non-commercial fan project: Warcraft and related intellectual property belong to Blizzard Entertainment, and this project is not affiliated with or endorsed by Blizzard.
